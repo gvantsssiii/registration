@@ -1,0 +1,162 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-image: url('./assets/background.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  width: 900%;
+  max-width: 1100px;
+}
+
+.left {
+  color: white;
+  max-width: 2500px;
+}
+
+.left h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.left p {
+  opacity: 0.9;
+  font-size: 16px;
+}
+
+.right {
+  width: 100%;
+  max-width: 800px; 
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.trial {
+  background-color: hsl(248, 32%, 49%);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+form {
+  background-color: white;
+  border-radius: 12px;
+  padding: 40px 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+input {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  border-color: hsl(154, 59%, 51%);
+  box-shadow: 0 0 5px rgba(86,204,157,0.4);
+}
+
+.input-wrapper {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.error-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+}
+
+
+.error {
+  font-size: 12px;
+  color: hsl(0, 100%, 74%);
+  text-align: right;
+}
+
+button {
+  background-color: hsl(154, 59%, 51%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: hsl(154, 65%, 45%);
+  transform: translateY(-2px);
+}
+
+.terms {
+  text-align: center;
+  font-size: 12px;
+  color: gray;
+  margin-top: 10px;
+}
+
+.terms span {
+  color: hsl(0, 100%, 74%);
+  font-weight: 600;
+}
+
+
+
+.thank-you h1 {
+  color: white;
+  font-size: 36px;
+  margin-bottom: 100px;
+}
+
+
+
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .left {
+    text-align: center;
+  }
+  .right {
+    max-width: 100%;
+  }
+}
